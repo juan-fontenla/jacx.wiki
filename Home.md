@@ -12,18 +12,18 @@ Las responsabilidades asociadas al rol de COO se irá alternando según las disp
 
 ### Tareas críticas
 
-* Autenticación y gestión de usuarios.
-* GPS.
-* Visualización de mapas.
-* Comunicación con Spotify para la gestión de listas de reproducción.
-* Comunicación con Google Maps para obtener datos de establecimientos.
+* Autenticación y gestión de usuarios - Xaime
+* GPS - Juan
+* Visualización de mapas - Clara
+* Comunicación con Spotify para la gestión de listas de reproducción - Ana
+* Comunicación con Google Maps para obtener datos de establecimientos - Ana
 
 ### Tareas no críticas
 
-* Reseñas sobre rutas y establecimientos.
-* UX.
-* Integración de redes sociales.
-* Sensores: evitar distracciones del conductor interactuando con la aplicación.
+* Reseñas sobre rutas y establecimientos - Xaime
+* UX - Clara
+* Integración de redes sociales - Ana
+* Sensores: evitar distracciones del conductor interactuando con la aplicación - Juan
 
 ## Descripción
 
