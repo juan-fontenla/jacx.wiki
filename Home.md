@@ -24,6 +24,8 @@ Las responsabilidades asociadas al rol de COO se irá alternando según las disp
 * UX - Clara
 * Integración de redes sociales - Ana
 * Sensores: evitar distracciones del conductor interactuando con la aplicación - Juan
+* Creación de albúm de fotos por viaje (y cafés) - Ana
+* Compartir los albunes de fotos y alamacenarlos por usuario - Xaime
 
 ## Descripción
 
