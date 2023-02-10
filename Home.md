@@ -26,7 +26,7 @@ Las responsabilidades asociadas al rol de COO se irá alternando según las disp
 * Sensores: evitar distracciones del conductor interactuando con la aplicación - Juan
 * Creación de albúm de fotos por viaje (y cafés) - Ana
 * Compartir los albunes de fotos y alamacenarlos por usuario - Xaime
-* Añadir elementos de Realidad Aumentada (posible funcionalidad) - Juan
+* Añadir elementos de Realidad Aumentada con el nombre de la cafetería para añadir a las fotos del viaje - Juan
 
 ## Descripción
 
