@@ -42,6 +42,28 @@ TripIt. Aplicación de gestión de viajes orientada al mundo laboral.
 ○	Sincronización de viajes con la bandeja de entrada del email.
 ○	Añadir planes de viaje.
 
+![image16](https://user-images.githubusercontent.com/82160845/220740826-bf92c914-6b57-48d1-8189-3d74a41f0452.png)
+![image14](https://user-images.githubusercontent.com/82160845/220740885-3a270e17-62eb-49cc-9993-f5bb32
+
+https://play.google.com/store/apps/details?id=io.lambus.app J
+
+Lambus. Aplicación de gestión de viajes, más orientada al ocio.
+
+●	Funcionalidades:
+○	Creación de viajes en grupo.
+○	Reserva en alojamientos y establecimientos
+○	Puntos de parada durante el viaje
+○	Compartir gastos.
+○	Compartir fotos y documentos.
+○	Cálculo de rutas.
+●	Capturas:
+
+
+![image4](https://user-images.githubusercontent.com/82160845/220740953-a27a9187-1f5e-443d-8fb6-250ee6da5b71.png)
+119931.png)
+![image15](https://user-images.githubusercontent.com/82160845/220741026-6541d2a0-5740-4bfc-9a9b-40ca41e38caf.png)
+
+
 
 
 
