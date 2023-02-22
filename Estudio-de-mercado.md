@@ -14,22 +14,28 @@ Circuit Runner: Es una aplicación que te permite realizar rutas de viaje. Para 
 <img src="https://user-images.githubusercontent.com/82160845/220739395-4fc6fd51-bf42-422c-8d0d-abc7c2053647.jpg" width="15%" height="15%"/>
 <img src="https://user-images.githubusercontent.com/82160845/220739480-0052e962-1a2c-4405-9440-6195eff37975.jpg" width="15%" height="15%"/>
 
-https://play.google.com/store/apps/details?id=com.lafourchette.lafourchette X
+https://play.google.com/store/apps/details?id=com.lafourchette.lafourchette
 
-The fork, es una aplicación dedicada a reservas en los restaurantes en una zona concreta de un mapa. También permite añadir reseñas a dichos restaurantes. Comparte con nuestra aplicación dichas funcionalidades.
+The fork, es una aplicación dedicada a reservas en los restaurantes en una zona concreta.
+
+* Funcionalidades:
+  *  Visualizar restaurantes en una zona concreta
+  *  Reservar en dichos restaurantes
+  *  Publicar reseñas
 
 <img src="https://user-images.githubusercontent.com/82160845/220739628-abf3ae87-a584-4011-b550-af6afbe8fc17.jpg" width="15%" height="15%"/>
 <img src="https://user-images.githubusercontent.com/82160845/220739679-583ec3df-a428-4689-a3fa-71c7494edfd1.jpg" width="15%" height="15%"/>
 
-La aplicación dispone de un mapa de la ciudad con los restaurantes, así como la nota media de las reseñas. 
-
 https://play.google.com/store/apps/details?id=com.burpple.app
 
-Burpple es una aplicación muy similar a The fork pero orientada completamente a cafeterías. Los usuarios pueden opinar y subir fotos sobre ellas. Nuestra aplicación integra esta funcionalidad al completo, por lo que deberíamos centrarnos en su mejora.
+Burpple es una aplicación muy similar a The fork pero orientada completamente a cafeterías. 
+
+* Funcionalidades:
+  * Ver cafeterías en una zona concreta
+  * Subir fotos de lo consumido en dichas cafeterías
 
 <img src="https://user-images.githubusercontent.com/82160845/220739915-1dc7f57a-a401-4417-ba0c-fd441d7a085a.jpg" width="15%" height="15%"/>
 <img src="https://user-images.githubusercontent.com/82160845/220740014-db2f8c8a-6632-4f70-aeaa-13a0fca7bbd3.jpg" width="15%" height="15%"/>
-a085a.jpg)
 
 https://play.google.com/store/apps/details?id=com.tripit
 
