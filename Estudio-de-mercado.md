@@ -1,12 +1,17 @@
 Existen diversas aplicaciones con una finalidad similar, donde seleccionar rutas, poder encontrar cafeterías y realizar comentarios sobre ellas y poder compartir listas de música o reproducirla desde la aplicación.
 
-https://play.google.com/store/apps/details?id=com.underwood.route_optimiser C
+https://play.google.com/store/apps/details?id=tr.com.ussal.smartrouteplanner
 
-Routing planner: Es una aplicación para planificar rutas de viaje, añadiendo distintas paradas. Una vez se definen las paradas te redirige a google maps, que sería el encargado de indicar la ruta.
+# Circuit Runner
 
-https://play.google.com/store/apps/details?id=tr.com.ussal.smartrouteplanner C
+Aplicación para planificar rutas de viaje. 
 
-Circuit Runner: Es una aplicación que te permite realizar rutas de viaje. Para cada ruta es necesario añadir mínimo dos paradas. Estima el tiempo de llegada, con las paradas indicadas, permite definir el tipo de viaje y la hora de inicio/llegada estimadas. Además el usuario puede indicar si la ruta fue fallida o completada, permitiendo pasar a la siguiente parada.
+* Funcionalidades:
+  * Crear rutas.
+  * Añadir paradas. 
+  * Estimar tiempo de llegada. 
+  * Definir el tipo de viaje y la hora de llegada y salida. 
+  * Indicar si la ruta fue fallida o completada, permitiendo pasar a la siguiente parada, hasta finalizar la ruta.
 
 <img src="https://user-images.githubusercontent.com/82160845/220739015-854316f6-265e-490d-8e76-63691e3b2c35.jpg" width="15%" height="15%"/>
 <img src="https://user-images.githubusercontent.com/82160845/220739120-5bd8c64d-5b56-449e-937f-3cc1bd019efd.jpg" width="15%" height="15%"/>
@@ -16,7 +21,9 @@ Circuit Runner: Es una aplicación que te permite realizar rutas de viaje. Para 
 
 https://play.google.com/store/apps/details?id=com.lafourchette.lafourchette
 
-The fork, es una aplicación dedicada a reservas en los restaurantes en una zona concreta.
+# The fork 
+
+Aplicación dedicada a reservas en los restaurantes en una zona concreta.
 
 * Funcionalidades:
   *  Visualizar restaurantes en una zona concreta
@@ -28,7 +35,9 @@ The fork, es una aplicación dedicada a reservas en los restaurantes en una zona
 
 https://play.google.com/store/apps/details?id=com.burpple.app
 
-Burpple es una aplicación muy similar a The fork pero orientada completamente a cafeterías. 
+# Burpple 
+
+Aplicación muy similar a The fork pero orientada completamente a cafeterías. 
 
 * Funcionalidades:
   * Ver cafeterías en una zona concreta
