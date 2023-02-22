@@ -67,7 +67,7 @@ Aplicación de gestión de viajes orientada al mundo laboral.
 
 # Lambus
 
-https://play.google.com/store/apps/details?id=io.lambus.app J
+https://play.google.com/store/apps/details?id=io.lambus.app 
 
 Aplicación de gestión de viajes, más orientada al ocio.
 
@@ -103,7 +103,7 @@ Esta aplicación permite al usuario circular por las mejores rutas con alertas e
 
 # Sygic GPS Navigation & Maps
 
-https://play.google.com/store/apps/details?id=com.sygic.aura&pli=1 A
+https://play.google.com/store/apps/details?id=com.sygic.aura&pli=1 
 
 Es una aplicación que dispone de mapas 3D sin conexión y compatible con Android Auto.
 
