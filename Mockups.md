@@ -21,7 +21,7 @@ Sobre una ruta se puede modificar el trayecto, ver la lista de imágenes compart
 <img src="https://user-images.githubusercontent.com/74610088/222230146-98d9eaa2-7617-48ad-b0a4-bafa6d3c3101.png" width="15%" height="15%"/>
 <img src="https://user-images.githubusercontent.com/74610088/222230152-35035d88-8e71-4b7c-9413-2cd8767d2cec.png" width="15%" height="15%"/>
 
-### Opciones del Usuario
+## Opciones del Usuario
 El usuario puede explorar rutas ya realizadas por otros usuarios, ver su album de imágenes, ver su lista de amigos, conectarse a spotify o ver el detalle de su perfil.
 
 <img src="https://user-images.githubusercontent.com/74610088/222229892-b0872b91-2996-4023-ac4e-e954e9ec06cf.png" width="15%" height="15%"/>
