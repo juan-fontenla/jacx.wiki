@@ -118,5 +118,5 @@ Es una aplicación que dispone de mapas 3D sin conexión y compatible con Androi
 <img src="https://user-images.githubusercontent.com/82160845/220741402-cd4ea10e-70c9-4ef4-b65b-198fd222ac40.jpg" width="15%" height="15%"/>
 <img src="https://user-images.githubusercontent.com/82160845/220741425-65d00350-4326-41a9-9263-d0790129bacc.jpg" width="15%" height="15%"/>
 
-## Conclusion
+# Conclusion
 Tras realizar el estudio de mercado hemos llegado a la conclusión de que todas las aplicaciones analizadas anteriormente son similares a la aplicación a diseñar, permiten conectarse a spotify, realizar rutas, recomendaciones de cafeterías, etc. Aunque sí bien es cierto, ninguna ofrece todas las funcionalidades conjuntas, al contrario que JACX, donde además de todo lo mencionado anteriormente, la optimización será el punto clave para su distinción.
