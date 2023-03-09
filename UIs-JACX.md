@@ -17,7 +17,4 @@
 <img src="https://user-images.githubusercontent.com/115803181/224142970-7812485a-9718-4d17-b5cf-532bca323ad2.png" width="15%" heigth="15%"/>
 
 ## Opciones del Usuario
-<img src="https://user-images.githubusercontent.com/82160845/224156755-53174124-678e-4577-a23a-b09c2756c56f.png" width="15%" heigth="15%"/>
-<img src="https://user-images.githubusercontent.com/82160845/224156789-2333369b-b5ba-4220-adfc-661f27e7a2ed.png" width="15%" heigth="15%"/>
-<img src="https://user-images.githubusercontent.com/82160845/224156685-5125f0c3-0015-4490-8188-93b4b08fe705.png" width="15%" heigth="15%"/>
-<img src="https://user-images.githubusercontent.com/82160845/224156614-0be65463-e199-4471-bac9-312e537e9c06.png" width="15%" heigth="15%"/>
+<img src="https://user-images.githubusercontent.com/74610088/224147544-2f5311bf-0467-493b-9877-cf8a7f7ff7f8.png" width="15%" heigth="15%"/>
