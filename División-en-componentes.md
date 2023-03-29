@@ -51,3 +51,26 @@ Vista donde se presentan un conjunto de álbumes en formato lista. Al pulsar sob
 ## Perfil de usuario
 
 Vista de los datos de un usuario, desde la que es posible editar dicha información. Se vuelve a la actividad de login en caso de que el usuario haga logout desde este componente.
+
+## Seleccionar Ruta
+
+Componente que presenta la actividad de detalle de un viaje. Este fragmento permite añadir, actualizar o eliminar una nueva parada en la ruta indicada y, tiene como objetivo facilitar el registro de nuevas paradas sobre la ubicación seleccionada para el viaje que realiza el usuario.
+
+* Trip Start: permite al usuario iniciar el viaje indicándole según avanza, las paradas asociadas a la ruta creada.
+* Trip End: permite al usuario finalizar el viaje de la ruta.
+
+## Lista de amigos de viaje
+
+Este componente se lanza tras pulsar la sección "Friends" del menú de detalle de un viaje. Presenta en formato lista, los amigos asociados a un determinado viaje. 
+
+En este fragmento, el usuario podrá confirmar si están todos los amigos que van a realizar el viaje y, en caso de que falte alguno, podrá añadirlo a través del botón más que lanzará una actividad para asociar un nuevo amigo al viaje.
+
+## Lista de música para el viaje
+
+Este componente se lanza tras pulsar la sección "Music" del menú de detalle de un viaje. Presenta en formato lista, la música añadida por el grupo de amigos que van a realizar el viaje.
+
+En este fragmento, tanto el usuario como el grupo de amigos tienen la posibilidad de añadir más música a través del botón más que lanzará una actividad para agregar una o varias canciones. Además, a través del icono de los tres puntos, se lanza una actividad para ver los detalles de cada una.
+
+## Álbum de viaje
+
+Este componente se lanza tras pulsar la sección "Album" del menú de detalle de un viaje. Presenta en formato lista, las publicaciones sobre el viaje que han hecho cada uno de los usuarios que pertenecen al grupo de amigos. Además, a través del botón más, se lanza una actividad para crear nuevas publicaciones por parte de los usuarios de ese viaje. 
