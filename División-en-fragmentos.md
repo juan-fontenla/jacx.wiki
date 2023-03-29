@@ -10,9 +10,9 @@ La lista de usuarios está compuesta por el fragmento con la lista y los botones
 
 De forma parecida al caso anterior, la vista de álbumes deberá tener una lista con los nombres de todos los álbumes y, a su vez, las fotos de un álbum se muestran en un fragmento diferente, de forma que en dispositivos tipo tablet se puedan visualizar simultáneamente la lista de álbumes y las fotos de aquel que esté seleccionado.
 
-# Detalle de un viaje
+# Detalle de la ruta
 
-En la pantalla de detalle de un viaje, cada uno de las vistas accesibles desde el menú inferior será un fragmento. A su vez, cada uno de estos puede estar divido en subfragmentos:
+En la pantalla de detalle de la ruta, cada uno de las vistas accesibles desde el menú inferior será un fragmento. A su vez, cada uno de estos puede estar divido en subfragmentos:
 
 ## Seleccionar Ruta
 
