@@ -2,8 +2,8 @@
 
 **¿Cuáles son los problemas que queremos resolver?**
 
-* cansancio del conductor
-* encontrar rutas "peligrosas"
+* Cansancio del conductor
+* Encontrar rutas "peligrosas"
 
 ### Solución
 
