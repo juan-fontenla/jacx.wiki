@@ -3,7 +3,9 @@
 **¿Cuáles son los problemas que queremos resolver?**
 
 * Gestion de viaxes grupales
-* Encontrar rutas "peligrosas"
+* Encontrar rutas "peligrosas
+* Utilización de varias apps distintas para hacer un viaje en coche
+* Fotos distintas en diferente dispositivos y personas para un mismo viaje
 
 ### Solución
 
