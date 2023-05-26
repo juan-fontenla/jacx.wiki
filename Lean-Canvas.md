@@ -51,6 +51,10 @@ Después de realizar el estudio de mercado a lo largo del proyecto, hemos detect
 
 **¿Cómo vamos a crear y mantener una relación con los usuarios? ¿Cómo podemos lograr fidelizarlos?**
 
+* Aplicación fácil de usar, intuitiva y estéticamente atractiva.
+* Ofreciendo contenido relevante y personalizado (preferencias musicales, destino de viaje...)
+* Comunicación constante: notificaciones, aCtualizaciones, nuevos destinos, nueva canciones...
+
 ### Canales
 
 **¿Qué canales de comunicación con nuestros clientes vamos a emplear?**
