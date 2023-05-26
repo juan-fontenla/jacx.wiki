@@ -2,14 +2,14 @@
 
 **¿Cuáles son los problemas que queremos resolver?**
 
-* Cansancio del conductor
+* Gestion de viaxes grupales
 * Encontrar rutas "peligrosas"
 
 ### Solución
 
 **¿Cuáles son las características más importantes de nuestra solución?**
 
-* Como esta aplicación se ha considerado para gente joven que disponen de carnet de conducir y que realizan viajes largos con sus amigos permite evitar el cansancio al conducir ya que pueden realizar relevos con el conductor a lo largo del viaje. 
+* Facilitar viajes con amigos y agrupar recuerdos de cada viaje
 
 * La aplicación seleccionará la ruta más segura y cómoda para realizar el viaje. 
 
