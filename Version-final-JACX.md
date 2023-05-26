@@ -12,7 +12,7 @@ Además, se gestionó como una API de comunicación con Google Maps que permitie
 
 **JACX** es una aplicación que facilita la gestión de viajes en grupo y permite realizar diferentes funcionalidades. Entre ellas, permite detectar la ubicación en tiempo real de los miembros del grupo y la posibilidad de crear rutas especificando su origen y destino. Esta aplicación está dirigida para aquellas personas que quieran realizar viajes en grupo ya que su otra función a destacar es la posibilidad de asociar a tus amigos al viaje. 
 
-JACX añade una sección para aquellas personas aventureras y fotógrafas ya que permite crear álbumes de fotos por viaje permitiendo así compartirlos y almacenarlos por usuario. El usuario se podrá registrar directamente en la propia aplicación o tendrá la posibilidad de acceder mediante la cuenta de Google o Spotify. En caso de que acceda mediante la cuenta de Spotify, le mostrará aquellas playlists creadas y sus canciones.
+Además, añade una sección para aquellas personas aventureras y fotógrafas ya que permite crear álbumes de fotos por viaje permitiendo así compartirlos y que todos los usuarios tengan acceso a las fotos del viaje. En relación con esto, permite a un usuario tener un álbum propio con todas las fotos de todos los viajes que el mismo haya subido. Por otra parte, el usuario se podrá registrar directamente en la propia aplicación o tendrá la posibilidad de acceder mediante la cuenta de Google o Spotify. En caso de que acceda mediante la cuenta de Spotify, le mostrará aquellas playlists creadas y sus canciones para que los usuarios puedan escuchar música a la vez que viajan.
 
 ## Sincronización con Google 
 
