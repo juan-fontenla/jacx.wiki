@@ -14,7 +14,7 @@ Además, se gestionó como una API de comunicación con Google Maps que permitie
 
 JACX añade una sección para aquellas personas aventureras y fotógrafas ya que permite crear álbumes de fotos por viaje permitiendo así compartirlos y almacenarlos por usuario. El usuario se podrá registrar directamente en la propia aplicación o tendrá la posibilidad de acceder mediante la cuenta de Google o Spotify. En caso de que acceda mediante la cuenta de Spotify, le mostrará aquellas playlists creadas y sus canciones.
 
-### Sincronización con Google 
+## Sincronización con Google 
 
 Para poder establecer la conexión con una cuenta de google es necesario realizar los siguientes pasos:
 
@@ -26,7 +26,7 @@ Para poder establecer la conexión con una cuenta de google es necesario realiza
 
 Una vez realizamos los pasos anteriores, guardamos.
 
-### Sincronización con Spotify
+## Sincronización con Spotify
 
 A la hora de comprobar el funcionamiento en Spotify es necesario realizar los siguientes pasos:
 
