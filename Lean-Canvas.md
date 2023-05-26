@@ -3,9 +3,7 @@
 **¿Cuáles son los problemas que queremos resolver?**
 
 * Gestion de viaxes grupales
-* Encontrar rutas "peligrosas
-* Utilización de varias apps distintas para hacer un viaje en coche
-* Fotos distintas en diferente dispositivos y personas para un mismo viaje
+* Encontrar rutas "peligrosas"
 
 ### Solución
 
@@ -59,11 +57,10 @@ Después de realizar el estudio de mercado a lo largo del proyecto, hemos detect
 
 ### Canales
 
-**¿Qué canales de comunicación con nuestros clientes vamos a emplear?**
+**¿Qué canales de comunicación con nuestros clientes vamos a emplear?¿Cómo vas a conseguir captar más usuarios?¿Cómo podemos mejorar la experiencia del usuario?**
 
-**¿Cómo vas a conseguir captar más usuarios?**
-
-**¿Cómo podemos mejorar la experiencia del usuario?**
+* Utilización de varias apps distintas para hacer un viaje en coche
+* Fotos distintas en diferente dispositivos y personas para un mismo viaje
 
 ### Segmento de mercado (Target)
 
